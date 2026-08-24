@@ -6,8 +6,8 @@ abstract: >-
   (demonstration, natural language, reward specification) shapes non-experts'
   trust in, and willingness to deploy, the resulting robot policies.
 authors:
-  - family-names: TODO
-    given-names: TODO
+  - family-names: D'Introno
+    given-names: Luigi
     affiliation: University College London
 date-released: 2026-08-24
 license: CC-BY-4.0
