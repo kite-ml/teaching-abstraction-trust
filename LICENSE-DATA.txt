@@ -1,0 +1,8 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The contents of data/ are licensed CC BY 4.0. You may share and adapt them for any purpose, including commercially, provided you give appropriate credit.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+ADDITIONAL CONDITION, binding on any use of this dataset:
+Do not attempt to re-identify participants, and do not combine this dataset with other sources for that purpose.

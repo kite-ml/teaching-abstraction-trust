@@ -1,0 +1,16 @@
+PERSONAL DATA SCAN
+============================================================
+
+Run at: 2026-08-24T11:44:55
+Files scanned: 47
+Findings: 0
+
+Checked every file in this bundle for:
+  - email address
+  - UUID (account or DB row id)
+  - URL
+  - IP address
+  - phone number
+  - identifying column names (user_id, participant_id, email, account, ...)
+
+RESULT: CLEAN — no personal data found.

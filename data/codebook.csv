@@ -1,0 +1,40 @@
+column,label,unit,source,description,n_missing,n_present
+display_id,Participant (figure label),id,derived,"P01..PN over the INCLUDED participants, in enrolment order — the label the paper figures print. Enrolment ids gap where someone did not finish; this does not. Not stable across runs: adding a participant renumbers everyone after them, so key on `pid` for anything longitudinal.",54,306
+method,Teaching method,3 levels,trials.csv,"demonstration < language < reward, ordered by abstraction.",0,360
+task,Task,3 levels,trials.csv,"place / sort / stack, within-subjects.",0,360
+difficulty,Task difficulty,2 levels,trials.csv,"medium / hard, within-subjects.",0,360
+trial_index,Trial position,0–17,trials.csv,Position in the Williams-square order; used to test order and fatigue effects.,0,360
+trust_teach,Trust after teaching,1–5,surveys.csv [trust_scale/teach],"Trust in the policy recorded immediately after the teaching step, before the rollout is seen (2 items, averaged).",45,315
+trust_review,Trust after rollout,1–5,surveys.csv [trust_scale/review],"Trust in the policy recorded after watching the rollout (2 items, averaged).",54,306
+perceived_control,Perceived control,1–7,surveys.csv [control_steer_effort/teach],"Felt control over what the robot learned and ability to express intent (2 items, averaged).",46,314
+teaching_effort,Self-reported teaching effort,1–7,surveys.csv [control_steer_effort/teach],"'Teaching the robot this way took a lot of effort.' Single item, higher = more effort.",46,314
+tlx_raw,Workload (Raw NASA-TLX),0–100,surveys.csv [nasa_tlx/teach],Unweighted mean of six NASA-TLX subscales. The performance subscale is reverse-coded so that higher always means more workload.,45,315
+deploy,Deploy decision,0/1,surveys.csv [deploy_confidence/review],'Would you deploy this policy on a real robot?' 1 = Deploy.,54,306
+deploy_confidence,Confidence in deploy decision,0–100,surveys.csv [deploy_confidence/review],Self-reported confidence in the deploy/withhold decision.,54,306
+expected_success,Expected successes out of 10,0–10,surveys.csv [deploy_confidence/review],Participant's own forecast of policy success rate; the subjective probability used for calibration.,60,300
+tlx_mental,NASA-TLX: mental,0–100,surveys.csv [nasa_tlx/teach],Higher = more workload.,45,315
+tlx_physical,NASA-TLX: physical,0–100,surveys.csv [nasa_tlx/teach],Higher = more workload.,45,315
+tlx_temporal,NASA-TLX: temporal,0–100,surveys.csv [nasa_tlx/teach],Higher = more workload.,45,315
+tlx_performance,NASA-TLX: performance,0–100,surveys.csv [nasa_tlx/teach],Reverse-coded so higher = more workload.,45,315
+tlx_effort,NASA-TLX: effort,0–100,surveys.csv [nasa_tlx/teach],Higher = more workload.,45,315
+tlx_frustration,NASA-TLX: frustration,0–100,surveys.csv [nasa_tlx/teach],Higher = more workload.,45,315
+trust_delta,Trust change,Δ 1–5,derived,trust_review − trust_teach: how much seeing the rollout moved trust.,54,306
+time_to_spec_s,Time to specification,s,trials.csv,Seconds from trial start to specification submitted.,45,315
+log_time_to_spec,Time to specification (log),log s,derived,Natural log; durations are strongly right-skewed.,45,315
+time_outlier,Idle-session flag,bool,derived,"Duration above 3600 s, which exceeds the whole session length: an abandoned tab rather than teaching time.",0,360
+n_spec_edits,Authoring edits,count,spec_edits.csv,"Number of spec_edit events; the process measure of authoring effort. 0 on demonstration trials, which author no spec.",0,360
+n_params_touched,Distinct parameters edited,count,spec_edits.csv,,178,182
+n_traj_samples,Demonstration samples,count,teach_complete.csv,Length of the teleoperated trajectory.,304,56
+policy_success,Policy outcome,0–1,trials.csv,"Re-scored success rate when available, otherwise the single observed rollout.",135,225
+outcome_observed,Outcome observed,bool,derived,False where no rollout outcome was recorded for the trial.,0,360
+policy_good,Policy meets deploy bar,0/1,derived,policy_success at or above the deploy threshold.,135,225
+expected_success_p,Forecast success probability,0–1,derived,expected_success / 10; the participant's subjective probability.,60,300
+brier_score,Brier score,0–1,derived,(forecast − outcome)²; lower is better-calibrated.,140,220
+calibration_error,Calibration error,−1..1,derived,forecast − outcome; positive = over-optimistic.,140,220
+trust_calibration_gap,Trust–outcome gap,−1..1,derived,Trust rescaled to 0–1 minus the observed outcome; positive = over-trust.,135,225
+deploy_correct,Appropriate reliance,0/1,derived,Deploy decision agrees with whether the policy met the bar.,135,225
+over_reliance,Over-reliance,0/1,derived,Deployed a policy that failed.,135,225
+under_reliance,Under-reliance,0/1,derived,Withheld a policy that succeeded.,135,225
+attention_check,Attention check administered,instrument id,trials.csv,"attention_check_1 (manipulation check) or attention_check_2 (instructed-response check). Blank on the other 16 trials by design — two per participant, on trials 6 and 13. Do not read missingness here as data loss.",325,35
+attention_check_response,Participant's answer,text,trials.csv,"The option the participant actually selected, verbatim. For attention_check_1 the correct option depends on the trial's teaching method; for attention_check_2 it is always 'None of the above'.",325,35
+attention_check_passed,Passed,bool,trials.csv,Whether the selected option matched the expected one. Verified against the instrument definitions in config.ATTENTION_CHECKS; agreed on every row.,325,35

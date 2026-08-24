@@ -1,0 +1,15 @@
+display_id,age_band,gender,edu_field,employment,job_technical,prog_exp,teleop_exp,robot_exp,ai_use,games_hours,games_years,survey_duration_s
+P01,25-34,Man,"Computer science, software engineering, or informatics",Employed full-time,"Yes, regularly",I write code professionally,Several times,I have operated one once or twice,Daily,1 to 5 hours,10 years or more,60
+P02,25-34,Man,"Business, economics, or law",Employed full-time,"No, none of these",I have tried a short course or tutorial,Once or twice,I have seen one in person but never operated one,Daily,Less than 1 hour,1 to 3 years,100
+P03,18-24,Man,Other,Employed full-time,"No, none of these","I write simple code occasionally (e.g. spreadsheets formulas, scripts)",Several times,I have operated one once or twice,Daily,1 to 5 hours,Less than 1 year,120
+P04,18-24,Woman,Engineering (other than software),Student,"Yes, regularly",I have tried a short course or tutorial,Once or twice,I have seen one in person but never operated one,Daily,,I have never played regularly,50
+P06,25-34,Woman,Other,Employed full-time,"No, none of these",I have never written computer code,Once or twice,I have never seen one in person,Daily,Less than 1 hour,Less than 1 year,80
+P07,25-34,Woman,Arts or humanities,Self-employed or freelance,"No, none of these",I have tried a short course or tutorial,Never,I have never seen one in person,Daily,,I have never played regularly,110
+P08,25-34,Man,"Business, economics, or law",Employed full-time,"No, none of these",I have never written computer code,Several times,I have seen one in person but never operated one,Daily,,4 to 9 years,90
+P09,25-34,Woman,Arts or humanities,Employed full-time,"No, none of these",I have never written computer code,Never,I have seen one in person but never operated one,Weekly,,4 to 9 years,180
+P10,25-34,Man,Arts or humanities,Employed full-time,"No, none of these","I write simple code occasionally (e.g. spreadsheets formulas, scripts)",Never,I have never seen one in person,Daily,1 to 5 hours,10 years or more,130
+P12,25-34,Woman,Other social sciences,Employed full-time,"No, none of these",I have never written computer code,Once or twice,I have seen one in person but never operated one,Daily,,I have never played regularly,130
+P13,45+,Woman,Other,Employed full-time,"Yes, regularly",I have never written computer code,Never,I have never seen one in person,Weekly,,I have never played regularly,230
+P14,25-34,Woman,"Business, economics, or law",Not currently working,"No, none of these",I have never written computer code,Never,I have never seen one in person,Weekly,,Less than 1 year,80
+P16,18-24,Woman,"Business, economics, or law",Employed full-time,"Yes, occasionally",I write code regularly but not professionally,Once or twice,I have seen one in person but never operated one,Daily,11 to 20 hours,10 years or more,230
+P17,25-34,Man,"Computer science, software engineering, or informatics",Employed full-time,"Yes, occasionally",I write code regularly but not professionally,Once or twice,I have operated one several times,Daily,Less than 1 hour,I have never played regularly,70

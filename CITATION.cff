@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: If you use this dataset or code, please cite the paper below.
+title: "Teaching Robots by Showing, Telling, or Grading: How Abstraction Shapes Non-Experts' Trust in Robot Policies"
+abstract: >-
+  Within-subjects study of how the abstraction level of a teaching method
+  (demonstration, natural language, reward specification) shapes non-experts'
+  trust in, and willingness to deploy, the resulting robot policies.
+authors:
+  - family-names: TODO
+    given-names: TODO
+    affiliation: University College London
+date-released: 2026-08-24
+license: CC-BY-4.0
+keywords:
+  - human-robot interaction
+  - trust
+  - robot learning
+  - end-user programming

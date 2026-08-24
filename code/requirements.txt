@@ -1,0 +1,6 @@
+pandas>=2.2,<3
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+pingouin>=0.5
+matplotlib>=3.8
