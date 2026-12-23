@@ -103,3 +103,5 @@ policy before publication.*
 ## Citation
 
 See `CITATION.cff`.
+
+Published by [Kite](https://kiteml.com).
